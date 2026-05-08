@@ -1,0 +1,10 @@
+# Product Images
+
+Place your product images here.
+
+Recommended sizes:
+- Thumbnail: 150x150 pixels
+- Product Detail: 400x400 pixels
+- Banner: 800x400 pixels
+
+Supported formats: JPG, PNG, GIF
